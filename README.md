@@ -11,4 +11,6 @@ Sit back, relax, and enjoy as this chapter of my story unfolds!
 
 
 
-commit message.. at the bottom of the page? like, here??
+commit message.. at the bottom of the page? like, here?? 
+uhh this is just like
+a short introduction of myself
